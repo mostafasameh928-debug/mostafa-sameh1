@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حجر ورقة مقص</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>حجر ورقة مقص</h1>
+        <h2>EL Darsh</h2>
+    </header>
+
+    <div class="score-board">
+        <div id="user-label" class="badge">أنت</div>
+        <div id="computer-label" class="badge">الكمبيوتر</div>
+        <span id="user-score">0</span>:<span id="computer-score">0</span>
+    </div>
+
+    <div class="result">
+        <p>اختر حركتك لبدء اللعبة.</p>
+    </div>
+
+    <div class="choices">
+        <div class="choice" id="r">
+            <span>🪨</span>
+        </div>
+        <div class="choice" id="p">
+            <span>📄</span>
+        </div>
+        <div class="choice" id="s">
+            <span>✂️</span>
+        </div>
+    </div>
+
+    <p id="action-message">اتخذ خطوتك</p>
+
+    <div class="history-log-container">
+        <h2>سجل الجولات الأخيرة</h2>
+        <ul id="history-log">
+        </ul>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
